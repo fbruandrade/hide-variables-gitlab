@@ -1,0 +1,7 @@
+stages:
+  - validate
+validate-hidden-variable:
+  stage: validate
+  image: node:latest
+  script:
+    - echo -n "$mongo" | md5sum

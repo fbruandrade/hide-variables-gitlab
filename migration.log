@@ -1,0 +1,491 @@
+2026-05-12 17:00:14,917 - INFO - Iniciando processo de migração para o grupo ID: 83
+2026-05-12 17:00:16,385 - INFO - Iniciando migração no grupo: seguranca-corporativa
+2026-05-12 17:00:16,386 - INFO - Processando variáveis de: seguranca-corporativa
+2026-05-12 17:00:20,161 - INFO - Iniciando migração no grupo: seguranca-corporativa/dev
+2026-05-12 17:00:20,162 - INFO - Processando variáveis de: seguranca-corporativa/dev
+2026-05-12 17:00:21,198 - INFO - Processando variáveis de: seguranca-corporativa/dev/areacorp-jks
+2026-05-12 17:00:21,353 - INFO -   Migrando variável: mongodb
+2026-05-12 17:00:21,899 - ERROR -   ✗ Erro ao migrar mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:00:22,723 - INFO - Iniciando migração no grupo: seguranca-corporativa/hml
+2026-05-12 17:00:22,725 - INFO - Processando variáveis de: seguranca-corporativa/hml
+2026-05-12 17:00:23,521 - INFO - Processando variáveis de: seguranca-corporativa/hml/areacorp-jks
+2026-05-12 17:00:23,615 - INFO -   Migrando variável: mongodb
+2026-05-12 17:00:23,837 - ERROR -   ✗ Erro ao migrar mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:00:23,980 - INFO - Processo de migração concluído.
+2026-05-12 17:05:13,956 - INFO - Iniciando processo de migração para o grupo ID: 83
+2026-05-12 17:05:14,937 - INFO - Iniciando migração no grupo: seguranca-corporativa
+2026-05-12 17:05:14,938 - INFO - Processando variáveis de: seguranca-corporativa
+2026-05-12 17:05:16,186 - INFO - Iniciando migração no grupo: seguranca-corporativa/dev
+2026-05-12 17:05:16,188 - INFO - Processando variáveis de: seguranca-corporativa/dev
+2026-05-12 17:05:17,042 - INFO - Processando variáveis de: seguranca-corporativa/dev/areacorp-jks
+2026-05-12 17:05:17,142 - INFO -   Migrando variável: mongodb
+2026-05-12 17:05:17,441 - ERROR -   ✗ Erro ao criar nova variável mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:05:17,441 - INFO -   ↪ Tentando restaurar variável original mongodb...
+2026-05-12 17:05:17,556 - CRITICAL -   !!! FALHA CRÍTICA: Não foi possível restaurar mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:05:17,559 - WARNING -   💾 Dados da variável mongodb salvos em failed_variables.json
+2026-05-12 17:05:18,164 - INFO - Iniciando migração no grupo: seguranca-corporativa/hml
+2026-05-12 17:05:18,166 - INFO - Processando variáveis de: seguranca-corporativa/hml
+2026-05-12 17:05:18,831 - INFO - Processando variáveis de: seguranca-corporativa/hml/areacorp-jks
+2026-05-12 17:05:18,929 - INFO -   Migrando variável: mongodb
+2026-05-12 17:05:19,234 - ERROR -   ✗ Erro ao criar nova variável mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:05:19,234 - INFO -   ↪ Tentando restaurar variável original mongodb...
+2026-05-12 17:05:19,331 - CRITICAL -   !!! FALHA CRÍTICA: Não foi possível restaurar mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:05:19,333 - WARNING -   💾 Dados da variável mongodb salvos em failed_variables.json
+2026-05-12 17:05:19,425 - INFO - Processo de migração concluído.
+2026-05-12 17:09:51,091 - INFO - Iniciando processo de migração para o grupo ID: 83
+2026-05-12 17:09:51,370 - INFO - Iniciando migração no grupo: seguranca-corporativa
+2026-05-12 17:09:51,371 - INFO - Processando variáveis de: seguranca-corporativa
+2026-05-12 17:09:52,111 - INFO - Iniciando migração no grupo: seguranca-corporativa/dev
+2026-05-12 17:09:52,111 - INFO - Processando variáveis de: seguranca-corporativa/dev
+2026-05-12 17:09:52,806 - INFO - Processando variáveis de: seguranca-corporativa/dev/areacorp-jks
+2026-05-12 17:09:52,906 - WARNING -   ⚠ Pulando variável mongodb: Valor contém caracteres não permitidos para masking (permitidos: alfanuméricos e @, _, -, :, +).
+2026-05-12 17:09:53,420 - INFO - Iniciando migração no grupo: seguranca-corporativa/hml
+2026-05-12 17:09:53,421 - INFO - Processando variáveis de: seguranca-corporativa/hml
+2026-05-12 17:09:54,112 - INFO - Processando variáveis de: seguranca-corporativa/hml/areacorp-jks
+2026-05-12 17:09:54,220 - WARNING -   ⚠ Pulando variável mongodb: Valor contém caracteres não permitidos para masking (permitidos: alfanuméricos e @, _, -, :, +).
+2026-05-12 17:09:54,375 - INFO - Processo de migração concluído.
+2026-05-12 17:11:28,434 - INFO - Iniciando processo de migração para o grupo ID: 83
+2026-05-12 17:11:28,750 - INFO - Iniciando migração no grupo: seguranca-corporativa
+2026-05-12 17:11:28,751 - INFO - Processando variáveis de: seguranca-corporativa
+2026-05-12 17:11:29,620 - INFO - Iniciando migração no grupo: seguranca-corporativa/dev
+2026-05-12 17:11:29,621 - INFO - Processando variáveis de: seguranca-corporativa/dev
+2026-05-12 17:11:30,324 - INFO - Processando variáveis de: seguranca-corporativa/dev/areacorp-jks
+2026-05-12 17:11:30,427 - WARNING -   ⚠ Pulando variável mongodb: Valor contém caracteres não permitidos para masking (permitidos: alfanuméricos e @, _, -, :, +).
+2026-05-12 17:11:30,926 - INFO - Iniciando migração no grupo: seguranca-corporativa/hml
+2026-05-12 17:11:30,926 - INFO - Processando variáveis de: seguranca-corporativa/hml
+2026-05-12 17:11:31,572 - INFO - Processando variáveis de: seguranca-corporativa/hml/areacorp-jks
+2026-05-12 17:11:31,675 - WARNING -   ⚠ Pulando variável mongodb: Valor contém caracteres não permitidos para masking (permitidos: alfanuméricos e @, _, -, :, +).
+2026-05-12 17:11:31,768 - INFO - Processo de migração concluído.
+2026-05-12 17:13:20,091 - INFO - Iniciando processo de migração para o grupo ID: 83
+2026-05-12 17:13:20,314 - INFO - Iniciando migração no grupo: seguranca-corporativa
+2026-05-12 17:13:20,314 - INFO - Processando variáveis de: seguranca-corporativa
+2026-05-12 17:13:21,235 - INFO - Iniciando migração no grupo: seguranca-corporativa/dev
+2026-05-12 17:13:21,236 - INFO - Processando variáveis de: seguranca-corporativa/dev
+2026-05-12 17:13:21,991 - INFO - Processando variáveis de: seguranca-corporativa/dev/areacorp-jks
+2026-05-12 17:13:22,093 - INFO -   Migrando variável: mongodb
+2026-05-12 17:13:22,307 - ERROR -   ✗ Erro da API ao criar nova variável mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:13:22,308 - WARNING -   ⚠ O GitLab rejeitou este valor para o modo 'Hidden'. Isso geralmente ocorre por caracteres especiais não suportados em variáveis mascaradas via API.
+2026-05-12 17:13:22,308 - INFO -   ↪ Tentando restaurar variável original mongodb...
+2026-05-12 17:13:22,402 - CRITICAL -   !!! FALHA CRÍTICA: Não foi possível restaurar mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:13:22,406 - WARNING -   💾 Dados da variável mongodb salvos em failed_variables.json
+2026-05-12 17:13:23,077 - INFO - Iniciando migração no grupo: seguranca-corporativa/hml
+2026-05-12 17:13:23,078 - INFO - Processando variáveis de: seguranca-corporativa/hml
+2026-05-12 17:13:23,755 - INFO - Processando variáveis de: seguranca-corporativa/hml/areacorp-jks
+2026-05-12 17:13:23,851 - INFO -   Migrando variável: mongodb
+2026-05-12 17:13:24,180 - ERROR -   ✗ Erro da API ao criar nova variável mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:13:24,180 - WARNING -   ⚠ O GitLab rejeitou este valor para o modo 'Hidden'. Isso geralmente ocorre por caracteres especiais não suportados em variáveis mascaradas via API.
+2026-05-12 17:13:24,180 - INFO -   ↪ Tentando restaurar variável original mongodb...
+2026-05-12 17:13:24,282 - CRITICAL -   !!! FALHA CRÍTICA: Não foi possível restaurar mongodb: 400: {'value': ['is invalid']}
+2026-05-12 17:13:24,285 - WARNING -   💾 Dados da variável mongodb salvos em failed_variables.json
+2026-05-12 17:13:24,373 - INFO - Processo de migração concluído.
+2026-05-13 16:42:24,883 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 16:42:24,883 - INFO - Grupo raiz ID: 83
+2026-05-13 16:42:24,883 - INFO - ----------------------------------------------------------
+2026-05-13 16:42:25,140 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 16:42:25,140 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 16:42:25,916 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 16:42:26,246 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 16:42:26,358 - WARNING -     [⚠] mongodb — pulando: contém caracteres inválidos para masking — permitidos: a-z A-Z 0-9 @ _ - : + . / =
+2026-05-13 16:42:26,358 - WARNING -     [⚠] teste — pulando: valor vazio
+2026-05-13 16:42:26,778 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 16:42:27,212 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 16:42:27,319 - WARNING -     [⚠] mongodb — pulando: contém caracteres inválidos para masking — permitidos: a-z A-Z 0-9 @ _ - : + . / =
+2026-05-13 16:42:27,403 - INFO - ==========================================================
+2026-05-13 16:42:27,403 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 16:42:27,403 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 16:42:27,403 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-13 16:42:27,404 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 16:42:27,404 - INFO -   ⚠  Puladas (valor incompatível):      3
+2026-05-13 16:42:27,404 - INFO -   ✗  Falhas:                            0
+2026-05-13 16:42:27,404 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 16:42:27,404 - INFO - ==========================================================
+2026-05-13 16:46:42,734 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 16:46:42,735 - INFO - Grupo raiz ID: 83
+2026-05-13 16:46:42,735 - INFO - ----------------------------------------------------------
+2026-05-13 16:46:42,938 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 16:46:42,938 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 16:46:43,717 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 16:46:44,123 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 16:46:44,234 - WARNING -     [⚠] mongodb — pulando: contém caracteres inválidos para masking — permitidos: a-z A-Z 0-9 @ _ - : + . / = (use --base64-fallback para converter automaticamente)
+2026-05-13 16:46:44,234 - WARNING -     [⚠] teste — pulando: valor vazio
+2026-05-13 16:46:44,648 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 16:46:44,958 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 16:46:45,059 - WARNING -     [⚠] mongodb — pulando: contém caracteres inválidos para masking — permitidos: a-z A-Z 0-9 @ _ - : + . / = (use --base64-fallback para converter automaticamente)
+2026-05-13 16:46:45,170 - INFO - ==========================================================
+2026-05-13 16:46:45,170 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 16:46:45,170 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 16:46:45,170 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-13 16:46:45,171 - INFO -   ✓  Migradas com valor Base64:         0
+2026-05-13 16:46:45,171 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 16:46:45,171 - INFO -   ⚠  Puladas (valor incompatível):      3
+2026-05-13 16:46:45,171 - INFO -   ✗  Falhas:                            0
+2026-05-13 16:46:45,171 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 16:46:45,171 - INFO - ==========================================================
+2026-05-13 16:46:55,465 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 16:46:55,465 - INFO - Grupo raiz ID: 83
+2026-05-13 16:46:55,465 - WARNING - Modo Base64 ativado: valores incompatíveis serão convertidos para Base64.
+2026-05-13 16:46:55,465 - INFO - ----------------------------------------------------------
+2026-05-13 16:46:55,754 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 16:46:55,755 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 16:46:56,709 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 16:46:57,232 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 16:46:57,337 - INFO -     [→] mongodb — valor incompatível com masking, convertendo para Base64...
+2026-05-13 16:46:57,338 - WARNING -     [⚠] mongodb — ATENÇÃO: valor armazenado como Base64. Pipelines que usam esta variável precisam decodificar: $(echo $mongodb | base64 -d)
+2026-05-13 16:46:57,631 - INFO -     [✓] mongodb — migrada: protected + masked + hidden.
+2026-05-13 16:46:57,631 - WARNING -     [⚠] teste — pulando: valor vazio
+2026-05-13 16:46:58,040 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 16:46:58,369 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 16:46:58,482 - INFO -     [→] mongodb — valor incompatível com masking, convertendo para Base64...
+2026-05-13 16:46:58,482 - WARNING -     [⚠] mongodb — ATENÇÃO: valor armazenado como Base64. Pipelines que usam esta variável precisam decodificar: $(echo $mongodb | base64 -d)
+2026-05-13 16:46:58,799 - INFO -     [✓] mongodb — migrada: protected + masked + hidden.
+2026-05-13 16:46:58,887 - INFO - ==========================================================
+2026-05-13 16:46:58,887 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 16:46:58,887 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 16:46:58,888 - INFO -   ✓  Migradas com sucesso:              2
+2026-05-13 16:46:58,888 - INFO -   ✓  Migradas com valor Base64:         0
+2026-05-13 16:46:58,889 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 16:46:58,889 - INFO -   ⚠  Puladas (valor incompatível):      1
+2026-05-13 16:46:58,889 - INFO -   ✗  Falhas:                            0
+2026-05-13 16:46:58,889 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 16:46:58,889 - INFO - ==========================================================
+2026-05-13 16:58:22,057 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 16:58:22,057 - INFO - Grupo raiz ID: 83
+2026-05-13 16:58:22,057 - INFO - ----------------------------------------------------------
+2026-05-13 16:58:22,270 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 16:58:22,271 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 16:58:23,050 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 16:58:23,462 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 16:58:23,642 - WARNING -     [⚠] teste — pulando: valor vazio
+2026-05-13 16:58:23,642 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-13 16:58:23,643 - WARNING -     [⚠] new_mongo — pulando: contém caracteres inválidos para masking — permitidos: a-z A-Z 0-9 @ _ - : + . / = (use --base64-fallback para converter automaticamente)
+2026-05-13 16:58:23,984 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 16:58:24,445 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 16:58:24,601 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-13 16:58:24,680 - INFO - ==========================================================
+2026-05-13 16:58:24,680 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 16:58:24,681 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 16:58:24,681 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-13 16:58:24,681 - INFO -   ✓  Migradas com valor Base64:         0
+2026-05-13 16:58:24,682 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 16:58:24,682 - INFO -   ⚠  Puladas (valor incompatível):      4
+2026-05-13 16:58:24,682 - INFO -   ✗  Falhas:                            0
+2026-05-13 16:58:24,682 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 16:58:24,682 - INFO - ==========================================================
+2026-05-13 17:51:37,041 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 17:51:37,041 - INFO - Grupo raiz ID: 83
+2026-05-13 17:51:37,068 - INFO - Modo de migração: REST (charset estrito)
+2026-05-13 17:51:37,068 - INFO - ------------------------------------------------------------
+2026-05-13 17:51:37,410 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 17:51:37,410 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 17:51:38,090 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 17:51:38,464 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:51:38,578 - WARNING -     [⚠] teste — pulando: valor vazio
+2026-05-13 17:51:38,578 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-13 17:51:38,578 - WARNING -     [⚠] new_mongo — pulando: contém caracteres inválidos para masking — use --username/--password para migrar via endpoint interno, ou --base64-fallback (use --base64-fallback ou --username/--password)
+2026-05-13 17:51:38,579 - WARNING -     [⚠] new — pulando: valor vazio
+2026-05-13 17:51:38,972 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 17:51:39,308 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 17:51:39,492 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-13 17:51:39,583 - INFO - ============================================================
+2026-05-13 17:51:39,583 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 17:51:39,583 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 17:51:39,583 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-13 17:51:39,583 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 17:51:39,584 - INFO -   ⚠  Puladas (valor incompatível):      5
+2026-05-13 17:51:39,584 - INFO -   ✗  Falhas:                            0
+2026-05-13 17:51:39,584 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 17:51:39,584 - INFO - ============================================================
+2026-05-13 17:51:58,242 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 17:51:58,242 - INFO - Grupo raiz ID: 83
+2026-05-13 17:52:01,008 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 17:52:01,009 - INFO - ------------------------------------------------------------
+2026-05-13 17:52:01,186 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 17:52:01,186 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 17:52:01,815 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 17:52:02,127 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:52:03,117 - ERROR -     [✗] teste — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:03,118 - INFO -     [↩] teste — tentando rollback...
+2026-05-13 17:52:03,211 - WARNING -     [⚠] teste — rollback original falhou: 400 Client Error: Bad Request for url: https://gitlab.fandrade.com.br/api/v4/projects/31/variables
+2026-05-13 17:52:03,346 - WARNING -     [⚠] teste — restaurada SEM mascaramento. Revisar: seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:52:03,612 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:03,613 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:52:03,706 - WARNING -     [⚠] mongodb — rollback original falhou: 400 Client Error: Bad Request for url: https://gitlab.fandrade.com.br/api/v4/projects/31/variables
+2026-05-13 17:52:03,854 - WARNING -     [⚠] mongodb — restaurada SEM mascaramento. Revisar: seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:52:04,177 - INFO -     [✓] new_mongo — migrada via endpoint interno: protected + masked + hidden.
+2026-05-13 17:52:05,029 - ERROR -     [✗] new — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:05,029 - INFO -     [↩] new — tentando rollback...
+2026-05-13 17:52:05,183 - WARNING -     [⚠] new — rollback original falhou: 400 Client Error: Bad Request for url: https://gitlab.fandrade.com.br/api/v4/projects/31/variables
+2026-05-13 17:52:05,323 - WARNING -     [⚠] new — restaurada SEM mascaramento. Revisar: seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:52:05,709 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 17:52:06,072 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 17:52:07,055 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:07,055 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:52:07,153 - WARNING -     [⚠] mongodb — rollback original falhou: 400 Client Error: Bad Request for url: https://gitlab.fandrade.com.br/api/v4/projects/30/variables
+2026-05-13 17:52:07,285 - WARNING -     [⚠] mongodb — restaurada SEM mascaramento. Revisar: seguranca-corporativa/hml/areacorp-jks
+2026-05-13 17:52:07,366 - INFO - ============================================================
+2026-05-13 17:52:07,366 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 17:52:07,366 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 17:52:07,366 - INFO -   ✓  Migradas com sucesso:              1
+2026-05-13 17:52:07,366 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 17:52:07,367 - INFO -   ⚠  Puladas (valor incompatível):      0
+2026-05-13 17:52:07,367 - INFO -   ✗  Falhas:                            4
+2026-05-13 17:52:07,367 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 17:52:07,367 - INFO - ============================================================
+2026-05-13 17:52:28,984 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 17:52:28,984 - INFO - Grupo raiz ID: 83
+2026-05-13 17:52:31,669 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 17:52:31,670 - INFO - ------------------------------------------------------------
+2026-05-13 17:52:31,923 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 17:52:31,924 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 17:52:32,639 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 17:52:32,974 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:52:34,025 - ERROR -     [✗] teste — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:34,025 - INFO -     [↩] teste — tentando rollback...
+2026-05-13 17:52:34,275 - INFO -     [✓] teste — restaurada com dados originais.
+2026-05-13 17:52:34,561 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:34,561 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:52:34,695 - INFO -     [✓] mongodb — restaurada com dados originais.
+2026-05-13 17:52:34,947 - ERROR -     [✗] new_mongo — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:34,947 - INFO -     [↩] new_mongo — tentando rollback...
+2026-05-13 17:52:35,071 - WARNING -     [⚠] new_mongo — rollback original falhou: 400 Client Error: Bad Request for url: https://gitlab.fandrade.com.br/api/v4/projects/31/variables
+2026-05-13 17:52:35,254 - WARNING -     [⚠] new_mongo — restaurada SEM mascaramento. Revisar: seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:52:35,592 - ERROR -     [✗] new — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:35,593 - INFO -     [↩] new — tentando rollback...
+2026-05-13 17:52:35,730 - INFO -     [✓] new — restaurada com dados originais.
+2026-05-13 17:52:36,119 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 17:52:36,425 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 17:52:37,425 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:52:37,425 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:52:37,560 - INFO -     [✓] mongodb — restaurada com dados originais.
+2026-05-13 17:52:37,690 - INFO - ============================================================
+2026-05-13 17:52:37,690 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 17:52:37,690 - INFO -   ✓  Já estavam corretas (ignoradas):   0
+2026-05-13 17:52:37,691 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-13 17:52:37,691 - INFO -   →  Só protected adicionado (PUT):     0
+2026-05-13 17:52:37,691 - INFO -   ⚠  Puladas (valor incompatível):      0
+2026-05-13 17:52:37,691 - INFO -   ✗  Falhas:                            5
+2026-05-13 17:52:37,691 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 17:52:37,691 - INFO - ============================================================
+2026-05-13 17:54:25,256 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 17:54:25,256 - INFO - Grupo raiz ID: 83
+2026-05-13 17:54:27,834 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 17:54:27,834 - INFO - ------------------------------------------------------------
+2026-05-13 17:54:28,056 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 17:54:28,056 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 17:54:28,863 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 17:54:29,270 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:54:30,414 - ERROR -     [✗] teste — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:54:30,414 - INFO -     [↩] teste — tentando rollback...
+2026-05-13 17:54:30,542 - INFO -     [✓] teste — restaurada com dados originais.
+2026-05-13 17:54:30,805 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:54:30,806 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:54:30,935 - INFO -     [✓] mongodb — restaurada com dados originais.
+2026-05-13 17:54:31,214 - ERROR -     [✗] new_mongo — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:54:31,215 - INFO -     [↩] new_mongo — tentando rollback...
+2026-05-13 17:54:31,341 - INFO -     [✓] new_mongo — restaurada com dados originais.
+2026-05-13 17:54:31,596 - ERROR -     [✗] new — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:54:31,596 - INFO -     [↩] new — tentando rollback...
+2026-05-13 17:54:31,727 - INFO -     [✓] new — restaurada com dados originais.
+2026-05-13 17:54:32,065 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 17:54:32,382 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 17:54:33,327 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:54:33,327 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:54:33,450 - INFO -     [✓] mongodb — restaurada com dados originais.
+2026-05-13 17:54:33,559 - INFO - ============================================================
+2026-05-13 17:54:33,560 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 17:54:33,560 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-13 17:54:33,560 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-13 17:54:33,560 - INFO -   ⚠  Puladas (valor incompatível):      0
+2026-05-13 17:54:33,560 - INFO -   ✗  Falhas:                            5
+2026-05-13 17:54:33,560 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 17:54:33,560 - INFO - ============================================================
+2026-05-13 17:55:25,682 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 17:55:25,682 - INFO - Grupo raiz ID: 83
+2026-05-13 17:55:28,108 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 17:55:28,108 - INFO - ------------------------------------------------------------
+2026-05-13 17:55:28,315 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 17:55:28,316 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 17:55:29,178 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 17:55:29,495 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 17:55:30,707 - INFO -     [✓] new — migrada via endpoint interno: protected + masked + hidden.
+2026-05-13 17:55:31,530 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 17:55:32,481 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 17:55:34,382 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 17:55:34,382 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 17:55:34,532 - INFO -     [✓] mongodb — restaurada com dados originais.
+2026-05-13 17:55:34,628 - INFO - ============================================================
+2026-05-13 17:55:34,629 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 17:55:34,629 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-13 17:55:34,629 - INFO -   ✓  Migradas com sucesso:              1
+2026-05-13 17:55:34,629 - INFO -   ⚠  Puladas (valor incompatível):      0
+2026-05-13 17:55:34,629 - INFO -   ✗  Falhas:                            1
+2026-05-13 17:55:34,629 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 17:55:34,629 - INFO - ============================================================
+2026-05-13 18:00:08,062 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 18:00:08,062 - INFO - Grupo raiz ID: 83
+2026-05-13 18:00:08,096 - DEBUG - Starting new HTTPS connection (1): gitlab.fandrade.com.br:443
+2026-05-13 18:00:08,248 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /users/sign_in HTTP/1.1" 200 13596
+2026-05-13 18:00:10,260 - DEBUG - https://gitlab.fandrade.com.br:443 "POST /users/sign_in HTTP/1.1" 302 97
+2026-05-13 18:00:10,552 - DEBUG - https://gitlab.fandrade.com.br:443 "GET / HTTP/1.1" 200 25775
+2026-05-13 18:00:10,570 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 18:00:10,570 - WARNING - MODO DRY-RUN: nenhuma alteração será aplicada.
+2026-05-13 18:00:10,570 - INFO - ------------------------------------------------------------
+2026-05-13 18:00:10,573 - DEBUG - Starting new HTTPS connection (1): gitlab.fandrade.com.br:443
+2026-05-13 18:00:10,765 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/83 HTTP/1.1" 200 2213
+2026-05-13 18:00:10,768 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 18:00:10,768 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 18:00:10,770 - DEBUG - Starting new HTTPS connection (1): gitlab.fandrade.com.br:443
+2026-05-13 18:00:10,920 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/83/variables?page=1&per_page=100 HTTP/1.1" 200 2
+2026-05-13 18:00:11,077 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/83/projects HTTP/1.1" 200 2
+2026-05-13 18:00:11,228 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/83/subgroups HTTP/1.1" 200 2607
+2026-05-13 18:00:11,600 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/84 HTTP/1.1" 200 7689
+2026-05-13 18:00:11,602 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 18:00:11,716 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/84/variables?page=1&per_page=100 HTTP/1.1" 200 2
+2026-05-13 18:00:12,003 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/84/projects HTTP/1.1" 200 5901
+2026-05-13 18:00:12,005 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 18:00:12,107 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/projects/31/variables?page=1&per_page=100 HTTP/1.1" 200 392
+2026-05-13 18:00:12,108 - DEBUG -     [DEBUG] new:
+2026-05-13 18:00:12,108 - DEBUG -       valor original : None
+2026-05-13 18:00:12,108 - DEBUG -       valor alvo     : None
+2026-05-13 18:00:12,108 - DEBUG -       attrs originais: masked=True | hidden=False | protected=True | raw=True
+2026-05-13 18:00:12,108 - DEBUG -       attrs alvo     : masked=True | hidden=True | protected=True | raw=True
+2026-05-13 18:00:12,109 - INFO -     [DRY-RUN] new — seria migrada via endpoint interno.
+2026-05-13 18:00:12,109 - DEBUG -     [DEBUG] mongodb:
+2026-05-13 18:00:12,109 - DEBUG -       valor original : '{"host":"localhost","port":"27001","user":"dev","password":"mudar123"}'
+2026-05-13 18:00:12,109 - DEBUG -       valor alvo     : '{"host":"localhost","port":"27001","user":"dev","password":"mudar123"}'
+2026-05-13 18:00:12,109 - DEBUG -       attrs originais: masked=True | hidden=False | protected=True | raw=True
+2026-05-13 18:00:12,109 - DEBUG -       attrs alvo     : masked=True | hidden=True | protected=True | raw=True
+2026-05-13 18:00:12,109 - INFO -     [DRY-RUN] mongodb — seria migrada via endpoint interno.
+2026-05-13 18:00:12,238 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/84/subgroups HTTP/1.1" 200 2
+2026-05-13 18:00:12,513 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/85 HTTP/1.1" 200 7689
+2026-05-13 18:00:12,515 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 18:00:12,603 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/85/variables?page=1&per_page=100 HTTP/1.1" 200 2
+2026-05-13 18:00:12,849 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/85/projects HTTP/1.1" 200 5901
+2026-05-13 18:00:12,851 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 18:00:12,945 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/projects/30/variables?page=1&per_page=100 HTTP/1.1" 200 157
+2026-05-13 18:00:12,946 - DEBUG -     [DEBUG] mongodb:
+2026-05-13 18:00:12,946 - DEBUG -       valor original : None
+2026-05-13 18:00:12,946 - DEBUG -       valor alvo     : None
+2026-05-13 18:00:12,946 - DEBUG -       attrs originais: masked=False | hidden=False | protected=True | raw=True
+2026-05-13 18:00:12,946 - DEBUG -       attrs alvo     : masked=True | hidden=True | protected=True | raw=True
+2026-05-13 18:00:12,947 - INFO -     [DRY-RUN] mongodb — seria migrada via endpoint interno.
+2026-05-13 18:00:13,032 - DEBUG - https://gitlab.fandrade.com.br:443 "GET /api/v4/groups/85/subgroups HTTP/1.1" 200 2
+2026-05-13 18:00:13,033 - INFO - ============================================================
+2026-05-13 18:00:13,033 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 18:00:13,033 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-13 18:00:13,033 - INFO -   ✓  Migradas com sucesso:              3
+2026-05-13 18:00:13,033 - INFO -   ⚠  Puladas (valor incompatível):      0
+2026-05-13 18:00:13,033 - INFO -   ✗  Falhas:                            0
+2026-05-13 18:00:13,033 - INFO - ============================================================
+2026-05-13 18:00:54,314 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 18:00:54,314 - INFO - Grupo raiz ID: 83
+2026-05-13 18:00:56,819 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 18:00:56,819 - INFO - ------------------------------------------------------------
+2026-05-13 18:00:57,005 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 18:00:57,005 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 18:00:57,883 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 18:00:58,219 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 18:00:59,294 - ERROR -     [✗] new — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 18:00:59,295 - INFO -     [↩] new — tentando rollback...
+2026-05-13 18:00:59,428 - WARNING -     [⚠] new — rollback original falhou: 400 Client Error: Bad Request for url: https://gitlab.fandrade.com.br/api/v4/projects/31/variables
+2026-05-13 18:00:59,559 - WARNING -     [⚠] new — restaurada SEM mascaramento. Revisar: seguranca-corporativa/dev/areacorp-jks
+2026-05-13 18:00:59,951 - INFO -     [✓] mongodb — migrada via endpoint interno: protected + masked + hidden.
+2026-05-13 18:01:00,288 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 18:01:00,746 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 18:01:01,726 - ERROR -     [✗] mongodb — endpoint interno falhou: Endpoint interno retornou HTTP 400: ["Variables value is invalid"]
+2026-05-13 18:01:01,726 - INFO -     [↩] mongodb — tentando rollback...
+2026-05-13 18:01:01,844 - INFO -     [✓] mongodb — restaurada com dados originais.
+2026-05-13 18:01:01,920 - INFO - ============================================================
+2026-05-13 18:01:01,920 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 18:01:01,921 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-13 18:01:01,921 - INFO -   ✓  Migradas com sucesso:              1
+2026-05-13 18:01:01,921 - INFO -   ⚠  Puladas (valor incompatível):      0
+2026-05-13 18:01:01,921 - INFO -   ✗  Falhas:                            2
+2026-05-13 18:01:01,921 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 18:01:01,921 - INFO - ============================================================
+2026-05-13 18:21:08,301 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-13 18:21:08,301 - INFO - Grupo raiz ID: 83
+2026-05-13 18:21:10,709 - INFO - Modo de migração: interno (user/senha)
+2026-05-13 18:21:10,710 - INFO - ------------------------------------------------------------
+2026-05-13 18:21:11,003 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-13 18:21:11,003 - INFO - [Grupo] seguranca-corporativa
+2026-05-13 18:21:11,749 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-13 18:21:12,103 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-13 18:21:13,122 - WARNING -     [⚠] new — atualização in-place falhou (HTTP 400: ["Variables value is invalid","Variables Only new variables can be set as masked and hidden."]), tentando delete+create...
+2026-05-13 18:21:13,122 - WARNING -     [⚠] new — valor não disponível via API (variável já mascarada) e ID interno não encontrado. Migre manualmente via UI do GitLab.
+2026-05-13 18:21:13,977 - INFO -     [✓] mongodb — atualizada in-place (ID 65): protected + masked + hidden.
+2026-05-13 18:21:14,757 - WARNING -     [⚠] mongo — atualização in-place falhou (HTTP 400: ["Variables Only new variables can be set as masked and hidden."]), tentando delete+create...
+2026-05-13 18:21:15,772 - INFO -     [✓] mongo — migrada via endpoint interno: protected + masked + hidden.
+2026-05-13 18:21:16,086 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-13 18:21:16,392 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-13 18:21:17,340 - WARNING -     [⚠] mongodb — atualização in-place falhou (HTTP 400: ["Variables value is invalid","Variables Only new variables can be set as masked and hidden."]), tentando delete+create...
+2026-05-13 18:21:17,340 - WARNING -     [⚠] mongodb — valor não disponível via API (variável já mascarada) e ID interno não encontrado. Migre manualmente via UI do GitLab.
+2026-05-13 18:21:17,432 - INFO - ============================================================
+2026-05-13 18:21:17,433 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-13 18:21:17,433 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-13 18:21:17,433 - INFO -   ✓  Migradas com sucesso:              2
+2026-05-13 18:21:17,434 - INFO -   ⚠  Puladas (valor incompatível):      2
+2026-05-13 18:21:17,434 - INFO -   ✗  Falhas:                            0
+2026-05-13 18:21:17,434 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-13 18:21:17,434 - INFO - ============================================================
+2026-05-14 14:18:39,548 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-14 14:18:39,548 - INFO - Grupo raiz ID: 83
+2026-05-14 14:18:41,808 - ERROR - Erro fatal: Login falhou: credenciais inválidas.
+Traceback (most recent call last):
+  File "/Users/fandrade/Projetos/Safra/hide-variables-gitlab/main.py", line 77, in main
+    client = GitLabClient(
+        url=url,
+    ...<3 lines>...
+        password=password,
+    )
+  File "/Users/fandrade/Projetos/Safra/hide-variables-gitlab/gitlab_client.py", line 33, in __init__
+    self._browser_session = self._login(username, password)
+                            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/fandrade/Projetos/Safra/hide-variables-gitlab/gitlab_client.py", line 66, in _login
+    raise ValueError('Login falhou: credenciais inválidas.')
+ValueError: Login falhou: credenciais inválidas.
+2026-05-14 14:19:52,566 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-14 14:19:52,566 - INFO - Grupo raiz ID: 83
+2026-05-14 14:19:52,592 - INFO - Modo de migração: REST (charset estrito)
+2026-05-14 14:19:52,592 - INFO - ------------------------------------------------------------
+2026-05-14 14:19:52,917 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-14 14:19:52,918 - INFO - [Grupo] seguranca-corporativa
+2026-05-14 14:19:54,080 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-14 14:19:54,447 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-14 14:19:54,597 - WARNING -     [⚠] new — pulando: valor vazio
+2026-05-14 14:19:54,597 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-14 14:19:54,597 - WARNING -     [⚠] mongo — pulando: valor vazio
+2026-05-14 14:19:55,095 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-14 14:19:55,623 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-14 14:19:55,746 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-14 14:19:55,957 - INFO - ============================================================
+2026-05-14 14:19:55,958 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-14 14:19:55,958 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-14 14:19:55,958 - INFO -   ✓  Migradas com sucesso:              0
+2026-05-14 14:19:55,958 - INFO -   ⚠  Puladas (valor incompatível):      4
+2026-05-14 14:19:55,958 - INFO -   ✗  Falhas:                            0
+2026-05-14 14:19:55,958 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-14 14:19:55,958 - INFO - ============================================================
+2026-05-14 14:20:23,883 - INFO - GitLab: https://gitlab.fandrade.com.br
+2026-05-14 14:20:23,884 - INFO - Grupo raiz ID: 83
+2026-05-14 14:20:23,908 - INFO - Modo de migração: REST (charset estrito)
+2026-05-14 14:20:23,909 - INFO - ------------------------------------------------------------
+2026-05-14 14:20:24,570 - INFO - Grupo raiz: seguranca-corporativa (ID: 83)
+2026-05-14 14:20:24,570 - INFO - [Grupo] seguranca-corporativa
+2026-05-14 14:20:26,048 - INFO -   [Grupo] seguranca-corporativa/dev
+2026-05-14 14:20:26,734 - INFO -     [Projeto] seguranca-corporativa/dev/areacorp-jks
+2026-05-14 14:20:26,877 - WARNING -     [⚠] new — pulando: valor vazio
+2026-05-14 14:20:26,878 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-14 14:20:26,878 - WARNING -     [⚠] mongo — pulando: valor vazio
+2026-05-14 14:20:27,223 - INFO -     [✓] qweqwe — migrada: protected + masked + hidden.
+2026-05-14 14:20:27,961 - INFO -   [Grupo] seguranca-corporativa/hml
+2026-05-14 14:20:28,321 - INFO -     [Projeto] seguranca-corporativa/hml/areacorp-jks
+2026-05-14 14:20:28,463 - WARNING -     [⚠] mongodb — pulando: valor vazio
+2026-05-14 14:20:28,570 - INFO - ============================================================
+2026-05-14 14:20:28,570 - INFO - RESUMO DA MIGRAÇÃO
+2026-05-14 14:20:28,570 - INFO -   ✓  Já hidden (ignoradas):              0
+2026-05-14 14:20:28,570 - INFO -   ✓  Migradas com sucesso:              1
+2026-05-14 14:20:28,570 - INFO -   ⚠  Puladas (valor incompatível):      4
+2026-05-14 14:20:28,570 - INFO -   ✗  Falhas:                            0
+2026-05-14 14:20:28,570 - INFO -   📋 Verifique failed_variables.json para itens não migrados
+2026-05-14 14:20:28,570 - INFO - ============================================================
